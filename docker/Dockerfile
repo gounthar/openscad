@@ -43,7 +43,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 # Clone the upstream OpenSCAD repository
 # Using specific commit for reproducible builds
-ARG OPENSCAD_COMMIT=72acd33f0b216a0ca06b7e1f3e72a15a9dddc9fa
+ARG OPENSCAD_COMMIT=edbc49b3e4ada43b4cb7762b43e233d30cf870c2
 RUN git clone https://github.com/openscad/openscad.git /openscad \
     && cd /openscad \
     && git checkout ${OPENSCAD_COMMIT} \
