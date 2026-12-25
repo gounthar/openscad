@@ -2,28 +2,28 @@ Origin: gounthar
 Label: OpenSCAD Multi-Arch
 Suite: stable
 Codename: stable
-Version: 2026.12.24
+Version: 2026.12.25
 Architectures: amd64 arm64 riscv64 
 Components: main
 Description: OpenSCAD packages for multiple architectures
-Date: Thu, 24 Dec 2026 02:08:57 +0000
+Date: Fri, 25 Dec 2026 02:09:47 +0000
 MD5Sum:
- 523072f1e9a2c89091ecd90b0e4b5821              945 main/binary-riscv64/Packages.gz
- b0c61c28490f103065aecea92d97c929             1678 main/binary-riscv64/Packages
- f8ca5bf4c73de49ba5af79bd49085a46             1032 main/binary-riscv64/Packages.xz
- 5a2ccca8df49d730c64ca7c81f611f48              942 main/binary-arm64/Packages.gz
- c3afb896ff59bc2b2ed4e5fbfd42b49c             1671 main/binary-arm64/Packages
- 194fc3f71797497438aa5f5932e9635f             1032 main/binary-arm64/Packages.xz
- 5b216e5c9d1b51c3f039e1cbf5ee9936              942 main/binary-amd64/Packages.gz
- 85b7bce9d6a97a0d1fba41d8c1eb11ee             1671 main/binary-amd64/Packages
- 35d1b7188a0aed2a73a00c64d39a8f0e             1032 main/binary-amd64/Packages.xz
+ e3905e08f30844c77ada3b51b06a54e4              942 main/binary-riscv64/Packages.gz
+ 8819c7f5f4b5f045e73096c25cb95b19             1678 main/binary-riscv64/Packages
+ cf6b9e10aafb60caef8843fce7feaa55             1036 main/binary-riscv64/Packages.xz
+ 779837bc4518ce549ea20e5f805015d9              943 main/binary-arm64/Packages.gz
+ 6f5d1cc212b207b4e453585a1b95e2e4             1671 main/binary-arm64/Packages
+ bccd715a8b6a2eab168d39a6a120b6e8             1032 main/binary-arm64/Packages.xz
+ fd96177e6289bcd44f80fd262b46ce77              943 main/binary-amd64/Packages.gz
+ 627a2385255e47e4b579c6d04c4036af             1671 main/binary-amd64/Packages
+ 0877bc93469fd3496161bcb3b0b7d431             1032 main/binary-amd64/Packages.xz
 SHA256:
- a547fd83101526d4d2206f41fad19f965254e50edd0b0f800c629eb9ad80cbca              945 main/binary-riscv64/Packages.gz
- 599e7cdf56ad554fb5503d45571ac6f18548a6906fd3077cb87d817a08d1d227             1678 main/binary-riscv64/Packages
- 78f5426b943670b26bdebb7f3fad45932c96f84226215e5a3cf70baa38fb033b             1032 main/binary-riscv64/Packages.xz
- a57c1c540ce3b98ced3ffa16f21c252016617b8d27fb4a0bf88f6e2176a3d1f1              942 main/binary-arm64/Packages.gz
- d30b4a1bdbf3c87791d406aae307d71a5167ba19203b8b586a46feada0820cdf             1671 main/binary-arm64/Packages
- 33df4caf3c55e33e3ab499cfabe554b9c9be445c1acf60d4fc0f0a5ecb3d1f5b             1032 main/binary-arm64/Packages.xz
- 182599b731d020662abdc8d16f04885097d0f702636cb8d09768e50124628538              942 main/binary-amd64/Packages.gz
- 6c472b8b55b9c9c679c2364612eac478c31f30ed3833f4e75593dfc09ac3e759             1671 main/binary-amd64/Packages
- da7f291d7a8de76e96165663c74fda1b4bc3e0706435cb6e508db58287e9ffe9             1032 main/binary-amd64/Packages.xz
+ f83206f6736a2dbd65b4650cdc0f7d7e761d562b1546281bd8f41b8650daea07              942 main/binary-riscv64/Packages.gz
+ b20da8df88c785f1c6db570afb766efa5a4d2cf1ee19e6438f02fe9ad65146a3             1678 main/binary-riscv64/Packages
+ f2c1d29d493f4731f0a36bda5cf8ed15dbbc849d992e76e565df4a3074d2f9ce             1036 main/binary-riscv64/Packages.xz
+ 907b116f858822316a3834639353a21e10eb4e732d8dab4333e103603bf2829b              943 main/binary-arm64/Packages.gz
+ bb20c5934178132261df957177cf4a73b4b01d0773106272498dbc1d91d415e1             1671 main/binary-arm64/Packages
+ 1eef4e0ff26792f8a06154c5a3754a5a6d7a5eeb319ce52c6a1f967bbaab6489             1032 main/binary-arm64/Packages.xz
+ 47c9a42cbae4aed1d389326fe074b6b5ffe3efe3346a89a0ee233b4c285af41d              943 main/binary-amd64/Packages.gz
+ e5e271e7cefd933a5db543d6a55b8c93aa227c5bdc96356a289dba030913824c             1671 main/binary-amd64/Packages
+ a2202942f2e30700140b2eb344931fb6bd9c3f5df14e25b2b1477cc4c65c27ac             1032 main/binary-amd64/Packages.xz
