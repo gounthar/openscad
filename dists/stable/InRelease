@@ -5,44 +5,44 @@ Origin: gounthar
 Label: OpenSCAD Multi-Arch
 Suite: stable
 Codename: stable
-Version: 2026.12.26
+Version: 2026.12.27
 Architectures: amd64 arm64 riscv64 
 Components: main
 Description: OpenSCAD packages for multiple architectures
-Date: Sat, 26 Dec 2026 02:10:27 +0000
+Date: Sun, 27 Dec 2026 02:13:39 +0000
 MD5Sum:
- aaad5667c157f5b6860d301c9418632e              945 main/binary-riscv64/Packages.gz
- bf55e6b873d8bcb67e028384529642fb             1678 main/binary-riscv64/Packages
- 80d6b69d2780052ff49a3fa518c580d3             1036 main/binary-riscv64/Packages.xz
- 3fa78d79ebee08c1f641b120c65a2bae              943 main/binary-arm64/Packages.gz
- 044a9e2b4b87c87bb3e72e8a0828acc5             1671 main/binary-arm64/Packages
- 4e60c5a848baacccbe604133b99a87ab             1032 main/binary-arm64/Packages.xz
- c94a592bdf7a06b844d7bcba448f1fce              940 main/binary-amd64/Packages.gz
- 487d10488090fbd9d9775e891ddd4616             1671 main/binary-amd64/Packages
- 1e548dcb7ee69f26085dabd84b030c6a             1032 main/binary-amd64/Packages.xz
+ 19e7645db29ea695f4a191a90eafc435              944 main/binary-riscv64/Packages.gz
+ 9d737decffeac38d16a4317e0f5eabc8             1678 main/binary-riscv64/Packages
+ 38ccd7936ed2a633b06d8ea60161d0f0             1032 main/binary-riscv64/Packages.xz
+ 88fa12633484811db9329dbe8b06f47b              942 main/binary-arm64/Packages.gz
+ ed8a6fdabee302d01c3b175c09173bbc             1671 main/binary-arm64/Packages
+ 62863b094a28c47d6d0b94b99accb11b             1032 main/binary-arm64/Packages.xz
+ 00da5f185b56ac6fddc370bd55731b85              944 main/binary-amd64/Packages.gz
+ d23596fa504f27b9e46440cfdfd92ce6             1671 main/binary-amd64/Packages
+ a2b4ff6e12942e4e4a30d030e98a4a79             1036 main/binary-amd64/Packages.xz
 SHA256:
- 21043056d04457022d5444b85ac2724d846282e5545e05dea91bba58ef86e3b8              945 main/binary-riscv64/Packages.gz
- 9ae3f609da9786249730badc52a19aaad6e84651874304040fe026da6f14fb5d             1678 main/binary-riscv64/Packages
- 065b7f69b2ede99b36fed1c4538373605dc2004cd0f900ca0d2df9a4d637e252             1036 main/binary-riscv64/Packages.xz
- 4a2be90779aa8d151bf6c2d7919be8e15cf9dfdebda11498971816719b0b9f9b              943 main/binary-arm64/Packages.gz
- cc4adbcbd1146ee81ea590c80d7e4600471e8b83affc3347b949d2dbd05d6b84             1671 main/binary-arm64/Packages
- b271cd3fd55f3500b96d2cc2586510309a2dc6aab6ae3678b267851d232e415a             1032 main/binary-arm64/Packages.xz
- b1d2401dcd8a20e352002a69a71da98af6c6413224b14df0bb9814d6a5c2e784              940 main/binary-amd64/Packages.gz
- 4df5a110b04014ad32ffa762ed39e22827818da393f2844137c2fdf1abdb2b08             1671 main/binary-amd64/Packages
- 2ba4bfa1bb83cb4b211e60fb7a70594d904ffe41439a0f8163914647de18070d             1032 main/binary-amd64/Packages.xz
+ 1e747bd4e8b5664e72656cd8c6e0641f93d2c27f8ffa8eb79ffadecf40f6d946              944 main/binary-riscv64/Packages.gz
+ 7af969a8a6ee5f6b8a16155b9937c872e6c70527c096374472c8b53c54a29f98             1678 main/binary-riscv64/Packages
+ 4b29c1f64d104b31573df22b9d0441d59ec2fd8716b6763355d33f1392fe3bf3             1032 main/binary-riscv64/Packages.xz
+ b73e17905277130d1aacd014930a68029d8b0f32f97835b7dda9b6bdc808eb44              942 main/binary-arm64/Packages.gz
+ f4304b7450bb119a1b171904fd6ddec6e762a975c4eb5b335ba8d4ab94588bd0             1671 main/binary-arm64/Packages
+ 87b7965a00a8732f088f90124ae1b1697cc644bd9b96024d7dc6500afd330c1a             1032 main/binary-arm64/Packages.xz
+ 78dbdf5892f43ba51bcbac241b65e69074d92175d56581f7e84ce14efc21f56e              944 main/binary-amd64/Packages.gz
+ c82da93cee24d62d5edccc1b7b934af6f4d1510e642f254e10904e21e3bc48e6             1671 main/binary-amd64/Packages
+ 2c1800770677189715f6b1a41476af61fb093c6c6645257d08648cac5ae66cf5             1036 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEVhiDQUJbAHQHIptI+xlj/DV1o50FAmsvIhMACgkQ+xlj/DV1
-o52BGQ//asVBCHO5fW1FkVkH+xTTKEnNMLrMq9+TIiNs5lnNGJ/TBNZ+FE5g50dv
-90sd8i4lm2JN//qtBF1sn9NRV1uFZSBbnRAbcMdTutwM0zoCPnYbZuLtlFbEFPdd
-1KV/m9vVL+Qi0iQgd1Eo4apsUIEsr6mndfgQplfdiBqQgqb5NdUOAyoe4/sLileW
-1Ky53Rs9LCwkrsQGpT8JH8bqHXTxOVuqnKEJMm7GwNzKeoqO9wOGPlh55ICuaAYL
-KmRqp4KCNwzlWDe1/ZsmtIA2Ht0c2b6QNkk8yThuF2eLkUi05iS2xFAiRUmBEvkJ
-zE8FlhLsR4a2RgfqTqbyxkgHMYfGtPwOr5nluFp3t5GO5ygCgebra4VhZmYRO1LM
-GBRO/LC2iLjcYud1r+IBLI7B12iqdu6gUm7ClWJYA/RcRet9okGGGB0RqjI0T3Zx
-ht5xjRpWwr4HLxHPOFDKzBdI7/n5W4SDsqiB8aYGFBMXIF6Gox8iPDb5MAtVMnfF
-wymI6sgxYwYt/wJAGIqYLULplYvE0OC/gkgOMfQfoFiTFpa/x8yxLFy89a3ylf4M
-lBoj0hm4VeOmkQZGwsTMPEy/nkkuVY4nLORv9D0BpsI+QyTS/1SSWIUUONJBviYg
-z9A5EJrfk6nBNTDv9SphVhpdLBNOnuMR3kU5LQnbnIqezoKENqg=
-=9SNF
+iQIzBAEBCgAdFiEEVhiDQUJbAHQHIptI+xlj/DV1o50FAmswdFMACgkQ+xlj/DV1
+o52y8Q/+Mqgkdu0H3Qi2TuTkV8y7cfez4yTtZ4KTLBl3iFkCTLAww1DXWTOPY621
+5m7tSQaSbKX3Ay6I2PRdN2Mp8AoDY4fkVToaJU8/If3j9ca3mvOANAx8RHIBd4Of
+rkSqSUBrSYt/l4r/B32xFy5twxYO1xZ8/e3yvEe/iOoOR8utLrIknIp4mV1SNNgV
+6RpXTXduAC0cIEARR2m78MNscfgmkKk04BFsRfZPjpkfxtyIP5f0G4aKFp9EZ0bj
+8LAO7Vx5c7eDRsj6o3zsv0Ljtg0Ie5BGefhK6If3ib88CGtpuhSCmiNjJzw+Yl/a
+cVxBvMeKNRBnljO2KrtZgIfbKCr+a31dRXdi9r88po6K2jkme0GuLVgUBmmOodFa
+IyMRwsZlb4zB2uI9rSq1XRv82KD1fjJWcMLYYKtNRQQSK8DxyW5f6+VinpieCUoB
+mwySl0PgeVOSF0Jhwi7SrcHyxkixk9QfvftPVLOmgf0Kf+EdPXIxeP994o2lUZ01
+cgNvPo46MItYpaQZMcPvXsH8YhEMY6k3Endb6BLTiT2RjpzWRRRLA8SPTKjs/CeM
+n7VJh/FEN5KHA7ZUMbWmxjiMjrCnutot1D87UrUJldXUPSQjQdcnYwOaE7f4Qzi2
+wxsg7ixVV6DFjpU43l8QF6jhLNpMfZehT/jh06A5AmKqj8kAzzA=
+=COcT
 -----END PGP SIGNATURE-----
